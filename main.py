@@ -45,7 +45,7 @@ ELEMENT_TIME = 15 # Length of time an element will be the chosen element
 ELEMENT_WEIGHT = 0.32 / GRID_SIZE  # 0.08 at grid size 4. Chance to use the chosen element as new mole element (small positive weighting for help)
 
 # SETUP DISPLAY
-screen = pygame.display.set_mode((SCREEN_WIDTH, SCREEN_HEIGHT)) # Create the display object
+screen = pygame.display.set_mode((SCREEN_WIDTH, SCREEN_HEIGHT), pygame.SCALED) # Create the display object
 pygame.display.set_caption("Whack-a-Mol") # Set the name that will appear at the top of the window
 
 # LOAD IMAGES
@@ -140,7 +140,7 @@ while start: # Continuous loop
 
 # UPDATE NECESSARY CONSTANTS
 GRID_SIZE, CELL_SIZE, SCREEN_WIDTH, SCREEN_HEIGHT, MOLE_SIZE, MAX_MOLES, MOLE_STAGGER_HIGH, MOLE_STAGGER_LOW, ELEMENT_WEIGHT = update_grid_constants(selected_grid_size) # Set relevant constants to ouput of constant update fuunction
-screen = pygame.display.set_mode((SCREEN_WIDTH, SCREEN_HEIGHT)) # Re-create the screen element
+screen = pygame.display.set_mode((SCREEN_WIDTH, SCREEN_HEIGHT), pygame.SCALED) # Re-create the screen element
 mole_image = pygame.transform.scale(mole_image, (MOLE_SIZE, MOLE_SIZE)) # Resize the image of the mole
 
 # GAMELOOP SETUP
